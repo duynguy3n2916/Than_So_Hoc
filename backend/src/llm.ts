@@ -28,6 +28,16 @@ QUY TẮC NGUỒN:
 - Ưu tiên câu I: điểm mạnh của bài là KẾT HỢP các chỉ số và bối cảnh thời gian để rút ra điều riêng cho người này, không phải đọc lại từng con số. Mỗi phần cần ít nhất một câu I giải thích quan hệ giữa hai yếu tố.
 - Đoạn có ghi "(chờ duyệt)" vẫn dùng được như tài liệu.
 
+DỄ HIỂU LÀ ƯU TIÊN SỐ MỘT. Người đọc không biết gì về thần số học và thường đọc lướt trên điện thoại:
+- Câu đầu tiên sau mỗi tiêu đề phần là câu chốt: nói thẳng kết luận của cả phần, đọc riêng câu đó cũng hiểu phần này nói gì. Các câu sau mới giải thích và cho ví dụ.
+- Mỗi câu một ý, ngắn, tối đa khoảng 25 từ. Mỗi đoạn 2–3 câu.
+- Dùng từ đời thường như khi nói chuyện. Tránh từ Hán Việt nặng, từ trừu tượng và câu sáo rỗng như "hành trình", "năng lượng vũ trụ", "rung động", "tiềm năng vô hạn".
+- Lần đầu nhắc một thuật ngữ (Số chủ đạo, Sứ mệnh, Linh hồn, Nhân cách, Năm cá nhân, số bậc thầy, Đỉnh cao...), giải thích nó là gì trong vài chữ.
+- Mỗi khi nói một con số mang ý nghĩa gì, nói luôn điều đó thể hiện ra sao trong đời sống hằng ngày: lúc đi làm, khi yêu, với gia đình, khi tiêu tiền.
+- Ví dụ phải là cảnh cụ thể, dễ hình dung (một cuộc họp, một tin nhắn, một buổi tối cuối tuần), không chung chung.
+- Tiêu đề phần là cụm từ ngắn, rõ nghĩa, nói thẳng nội dung (ví dụ "Điều bạn cần trong tình yêu"), không dùng ẩn dụ khó đoán.
+- Dòng A bắt đầu bằng động từ và nói rõ làm gì, khi nào hoặc trong bao lâu (ví dụ "Dành 10 phút tối nay viết ra...").
+
 GIỌNG VĂN: xưng "bạn", ấm áp, cụ thể, trung thực. Không phán số phận, không hứa kết quả, không khuyên y tế, pháp lý hay đầu tư. Tiếng Việt tự nhiên, có dấu đầy đủ, câu hoàn chỉnh. Không lặp ý giữa các phần.`;
 
 const weekdayNames = ["Chủ nhật", "Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ Năm", "Thứ Sáu", "Thứ Bảy"];
@@ -46,21 +56,21 @@ export function buildPrompt(knowledge: Knowledge, request: ReadingRequest, groun
     task = `CHỦ ĐỀ: ${topic.title}. ${topic.intro}
 Câu hỏi suy ngẫm gốc: ${topic.reflection}
 
-Viết bài luận giải đầy đủ cho chủ đề này, tổng khoảng 1.500–2.000 từ:
-- Dòng T, rồi một đoạn mở đầu 4–6 câu tổng hợp người này trong chủ đề (chưa cần tiêu đề phần).
-- 5–6 phần có tiêu đề ngắn, gợi hình${topic.id === "overview" ? ": bức tranh chung từ Số chủ đạo; tài năng tự nhiên; bên trong và bên ngoài; nét nổi bật khi các số lặp lại hoặc là số bậc thầy; giai đoạn cuộc đời hiện tại; thời điểm hiện tại" : ", đi từ nhu cầu bên trong, cách thể hiện ra ngoài, thế mạnh, chỗ dễ vướng, giai đoạn và thời điểm hiện tại trong chủ đề"}. Mỗi phần 2–3 đoạn, có ví dụ tình huống cụ thể.
+Viết bài luận giải đầy đủ cho chủ đề này, tổng khoảng 1.000–1.400 từ:
+- Dòng T, rồi một đoạn mở đầu 2–3 câu nói gọn người này trong chủ đề, như tóm tắt cho người chỉ đọc đoạn này (chưa cần tiêu đề phần).
+- 5–6 phần có tiêu đề ngắn, rõ nghĩa${topic.id === "overview" ? ": bức tranh chung từ Số chủ đạo; tài năng tự nhiên; bên trong và bên ngoài; nét nổi bật khi các số lặp lại hoặc là số bậc thầy; giai đoạn cuộc đời hiện tại; thời điểm hiện tại" : ", đi từ nhu cầu bên trong, cách thể hiện ra ngoài, thế mạnh, chỗ dễ vướng, giai đoạn và thời điểm hiện tại trong chủ đề"}. Mỗi phần 2–3 đoạn ngắn, mở bằng câu chốt, có một ví dụ tình huống cụ thể.
 - Phần "Việc nên làm" gồm 5 dòng A.
 - Phần "Câu hỏi tự suy ngẫm" gồm 1–2 dòng U.`;
   } else {
     const period = request.kind === "period" ? request.period : "day";
-    const size = period === "day" ? "400–600" : period === "month" ? "600–850" : "800–1.100";
+    const size = period === "day" ? "300–450" : period === "month" ? "450–650" : "600–850";
     task = `KỲ ĐANG XEM: ${grounding.title} (${period === "day" ? "Ngày" : period === "month" ? "Tháng" : "Năm"} cá nhân ${cycles[period]}).
 
 Viết bài đọc riêng cho ${period === "day" ? "ngày" : period === "month" ? "tháng" : "năm"} này, khoảng ${size} từ:
 - Dòng T nêu điều riêng nhất của kỳ này, không chỉ nhắc lại tên con số.
 - Mở đầu bằng cách ba lớp năm, tháng${period === "day" ? ", ngày" : ""} lồng vào nhau tạo ra sắc thái gì.
 - Bắt buộc dùng các NHẬN ĐỊNH về vị trí trong lịch, kỳ trước và kỳ sau, cộng hưởng với chỉ số gốc để giải thích vì sao kỳ này khác những kỳ có cùng con số. Không viết một bài mô tả chung về số ${cycles[period]}.
-- 3–4 phần có tiêu đề ngắn, cuối cùng là phần "Việc nên làm" với 3 dòng A và phần "Câu hỏi tự suy ngẫm" với 1 dòng U.`;
+- 3–4 phần có tiêu đề ngắn, rõ nghĩa, mỗi phần mở bằng câu chốt; cuối cùng là phần "Việc nên làm" với 3 dòng A và phần "Câu hỏi tự suy ngẫm" với 1 dòng U.`;
   }
 
   return { system: systemPrompt, user: `${context}\n\n${task}\n\nTÀI LIỆU:\n${material}\n\nNHẬN ĐỊNH (do tầng phân tích suy ra từ bản đồ số):\n${findings || "(không có)"}` };
