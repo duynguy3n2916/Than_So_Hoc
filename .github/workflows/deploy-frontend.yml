@@ -1,0 +1,70 @@
+# Test frontend trên mọi pull request; build trang tĩnh và đưa lên S3 + CloudFront khi push vào main.
+# Phần deploy chỉ chạy khi đã đặt biến AWS_ROLE_ARN (xem docs/deploy-aws.md).
+name: Frontend
+
+on:
+  push:
+    branches: [main]
+    paths: ["frontend/**", "shared/**", ".github/workflows/deploy-frontend.yml"]
+  pull_request:
+    paths: ["frontend/**", "shared/**", ".github/workflows/deploy-frontend.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+
+  deploy:
+    needs: test
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.AWS_ROLE_ARN != ''
+    runs-on: ubuntu-latest
+    concurrency: deploy-frontend
+    permissions:
+      contents: read
+      id-token: write
+    defaults:
+      run:
+        working-directory: frontend
+    env:
+      BUCKET: ${{ vars.S3_BUCKET }}
+      DISTRIBUTION: ${{ vars.CLOUDFRONT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - name: Build trang tĩnh
+        env:
+          NEXT_PUBLIC_READING_API_URL: ${{ vars.API_URL }}
+        run: npm run build
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
+          aws-region: ${{ vars.AWS_REGION || 'ap-southeast-1' }}
+      - name: Đưa lên S3
+        # Tệp trong _next/static có mã băm trong tên nên được cache lâu; HTML và phần còn lại luôn kiểm tra bản mới.
+        # Tệp _next/static cũ được giữ lại để người đang mở trang cũ không bị lỗi.
+        run: |
+          aws s3 sync out/_next/static "s3://$BUCKET/_next/static" --cache-control "public,max-age=31536000,immutable"
+          aws s3 sync out/ "s3://$BUCKET" --delete --exclude "_next/static/*" --cache-control "no-cache"
+      - name: Làm mới CloudFront
+        run: aws cloudfront create-invalidation --distribution-id "$DISTRIBUTION" --paths "/*" > /dev/null

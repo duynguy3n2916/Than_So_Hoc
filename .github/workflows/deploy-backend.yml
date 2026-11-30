@@ -1,0 +1,106 @@
+# Test backend trên mọi pull request; deploy lên Lambda khi push vào main.
+# Phần deploy chỉ chạy khi đã đặt biến AWS_ROLE_ARN (xem docs/deploy-aws.md).
+name: Backend
+
+on:
+  push:
+    branches: [main]
+    paths: ["backend/**", "shared/**", "scripts/package-lambda.sh", ".github/workflows/deploy-backend.yml"]
+  pull_request:
+    paths: ["backend/**", "shared/**", "scripts/package-lambda.sh", ".github/workflows/deploy-backend.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+
+  deploy:
+    needs: test
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.AWS_ROLE_ARN != ''
+    runs-on: ubuntu-latest
+    concurrency: deploy-backend
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      AWS_REGION: ${{ vars.AWS_REGION || 'ap-southeast-1' }}
+      FUNCTION: ${{ vars.LAMBDA_FUNCTION || 'than-so-hoc-api' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
+          aws-region: ${{ env.AWS_REGION }}
+
+      - name: Đóng gói zip
+        run: bash scripts/package-lambda.sh "$RUNNER_TEMP/lambda.zip"
+
+      - name: Cập nhật code
+        run: |
+          aws lambda update-function-code --function-name "$FUNCTION" --zip-file "fileb://$RUNNER_TEMP/lambda.zip" > /dev/null
+          aws lambda wait function-updated --function-name "$FUNCTION"
+
+      - name: Cập nhật biến môi trường
+        # Lệnh này ghi đè toàn bộ biến, nên phải gửi đủ mọi biến mỗi lần. Biến để trống được bỏ qua.
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+          OPENAI_REASONING_EFFORT: ${{ vars.OPENAI_REASONING_EFFORT }}
+          FRONTEND_ORIGIN: ${{ vars.FRONTEND_ORIGIN }}
+        run: |
+          jq -n '{Variables: ({
+            AWS_LAMBDA_EXEC_WRAPPER: "/opt/bootstrap",
+            AWS_LWA_INVOKE_MODE: "response_stream",
+            AWS_LWA_READINESS_CHECK_PATH: "/api/health",
+            PORT: "8080",
+            TRUST_PROXY: "true",
+            OPENAI_API_KEY: env.OPENAI_API_KEY,
+            OPENAI_MODEL: env.OPENAI_MODEL,
+            OPENAI_REASONING_EFFORT: env.OPENAI_REASONING_EFFORT,
+            FRONTEND_ORIGIN: env.FRONTEND_ORIGIN
+          } | with_entries(select(.value != null and .value != "")))}' > "$RUNNER_TEMP/env.json"
+          aws lambda update-function-configuration --function-name "$FUNCTION" --environment "file://$RUNNER_TEMP/env.json" > /dev/null
+          aws lambda wait function-updated --function-name "$FUNCTION"
+          rm "$RUNNER_TEMP/env.json"
+
+      - name: Publish version và chuyển alias live
+        run: |
+          previous=$(aws lambda get-alias --function-name "$FUNCTION" --name live --query FunctionVersion --output text)
+          version=$(aws lambda publish-version --function-name "$FUNCTION" --query Version --output text)
+          aws lambda update-alias --function-name "$FUNCTION" --name live --function-version "$version" > /dev/null
+          echo "previous=$previous" >> "$GITHUB_ENV"
+          echo "Alias live: version $previous -> $version"
+
+      - name: Kiểm tra /api/health, lỗi thì quay lại version cũ
+        env:
+          API_URL: ${{ vars.API_URL }}
+        run: |
+          if [ -z "$API_URL" ]; then echo "Chưa đặt biến API_URL, bỏ qua bước kiểm tra."; exit 0; fi
+          for attempt in 1 2 3 4 5 6; do
+            if curl -fsS --max-time 20 "${API_URL%/}/api/health"; then echo; exit 0; fi
+            sleep 10
+          done
+          echo "Backend không trả lời, quay alias live về version $previous."
+          aws lambda update-alias --function-name "$FUNCTION" --name live --function-version "$previous" > /dev/null
+          exit 1

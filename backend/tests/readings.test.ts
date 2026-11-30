@@ -51,7 +51,7 @@ test("bài theo tháng, năm và chủ đề có nhận định kết hợp", as
 });
 
 function events(body: string) {
-  return body.trim().split("\n\n").map((chunk) => {
+  return body.trim().split("\n\n").filter((chunk) => !chunk.startsWith(":")).map((chunk) => {
     const [eventLine, dataLine] = chunk.split("\n");
     return { event: eventLine.replace("event: ", ""), data: JSON.parse(dataLine.replace("data: ", "")) };
   });
@@ -105,4 +105,26 @@ test("lỗi OpenAI trả về bản tĩnh để giao diện dùng tiếp", async
   equal(failure.data.fallback.origin, "static");
   const json = await app.inject({ method: "POST", url: "/api/readings", payload: { kind: "period", period: "day", chart, when: when(3) } });
   equal(json.statusCode, 429);
+});
+
+test("gửi nhịp giữ kết nối khi mô hình im lặng", async (context) => {
+  const generate: Generator = async (_prompt, onText) => {
+    await new Promise((resolve) => setTimeout(resolve, 60));
+    onText("T Tiêu đề\nS [soulUrge-11] Bạn cần kết nối tinh thần.\n");
+  };
+  const app = await createApp(undefined, { llm: { model: "test", generate }, heartbeatMs: 10 });
+  context.after(() => app.close());
+  const response = await app.inject({ method: "POST", url: "/api/readings/stream", payload: { kind: "topic", topicId: "love", chart, when: when(30) } });
+  match(response.body, /^: ping$/m);
+  equal(events(response.body).at(-1)!.event, "done");
+});
+
+test("trustProxy: giới hạn tần suất tính theo IP thật trong x-forwarded-for", async (context) => {
+  const generate: Generator = async (_prompt, onText) => { onText("T Tiêu đề\nS [soulUrge-11] Bạn cần kết nối tinh thần.\n"); };
+  const app = await createApp(undefined, { llm: { model: "test", generate }, rateLimit: 1, trustProxy: true });
+  context.after(() => app.close());
+  const ask = (ip: string, day: number) => app.inject({ method: "POST", url: "/api/readings", headers: { "x-forwarded-for": ip }, payload: { kind: "period", period: "day", chart, when: when(day) } });
+  equal((await ask("203.0.113.1", 1)).statusCode, 200);
+  equal((await ask("203.0.113.2", 2)).statusCode, 200);
+  equal((await ask("203.0.113.1", 3)).statusCode, 429);
 });

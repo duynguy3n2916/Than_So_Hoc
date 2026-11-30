@@ -9,3 +9,4 @@ playwright-report/
 pw.local.config.ts
 .env.local
 .env.*.local
+lambda.zip
