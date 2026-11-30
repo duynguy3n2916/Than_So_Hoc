@@ -58,3 +58,7 @@ npm.cmd run build
 ```
 
 Lệnh `npm.cmd start` chạy mã đã build trong `dist/`. Giữ thư mục `shared/content/` cùng cấp với `backend/` để API đọc nội dung.
+
+## Deploy
+
+Backend chạy trên AWS Lambda (Function URL có streaming), frontend trên S3 + CloudFront. Cách thiết lập và các biến cần đặt: [docs/deploy-aws.md](../docs/deploy-aws.md). Gói zip cho Lambda tạo bằng `bash scripts/package-lambda.sh` (chạy trên Linux, macOS hoặc WSL; GitHub Actions tự làm việc này).

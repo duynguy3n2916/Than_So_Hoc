@@ -7,7 +7,11 @@ import { buildPrompt, generatorFromEnv, InterpretationError, type Generator } fr
 
 const loopbackOrigins = ["http://127.0.0.1:3000", "http://localhost:3000"];
 
-type AppOptions = { llm?: { model: string; generate: Generator } | null; rateLimit?: number };
+/**
+ * trustProxy: đọc IP người dùng từ x-forwarded-for khi chạy sau proxy (Lambda Web Adapter, load balancer).
+ * heartbeatMs: chu kỳ gửi dòng chú thích SSE để proxy và mạng di động không cắt luồng đang im lặng.
+ */
+type AppOptions = { llm?: { model: string; generate: Generator } | null; rateLimit?: number; trustProxy?: boolean; heartbeatMs?: number };
 type Body = { kind: "topic" | "period"; topicId?: string; period?: Period; chart: Chart; when: When };
 
 const numberValue = { type: ["integer", "null"], minimum: 1, maximum: 33 };
@@ -73,7 +77,7 @@ function lineReader(grounding: Grounding, onLine: (line: Line) => void) {
 export async function createApp(origins = loopbackOrigins, options: AppOptions = {}) {
   const knowledge: Knowledge = await loadKnowledge();
   const llm = options.llm === undefined ? generatorFromEnv() : options.llm;
-  const app = Fastify({ bodyLimit: 8 * 1024, ajv: { customOptions: { removeAdditional: false } } });
+  const app = Fastify({ trustProxy: options.trustProxy ?? process.env.TRUST_PROXY?.trim().toLowerCase() === "true", bodyLimit: 8 * 1024, ajv: { customOptions: { removeAdditional: false } } });
   await app.register(cors, { origin: origins, methods: ["GET", "HEAD", "POST"], allowedHeaders: ["content-type"], credentials: false });
 
   const cache = new Map<string, Reading>();
@@ -148,6 +152,7 @@ export async function createApp(origins = loopbackOrigins, options: AppOptions =
     }
     const controller = new AbortController();
     reply.raw.on("close", () => { if (!reply.raw.writableFinished) controller.abort(); });
+    const heartbeat = setInterval(() => { if (!reply.raw.writableEnded) reply.raw.write(": ping\n\n"); }, options.heartbeatMs ?? 15_000);
     try {
       const reading = await generate(prepared.parsed, prepared.grounding, prepared.key, (meta) => send("meta", meta), (line) => send("line", line), controller.signal);
       send("done", reading);
@@ -156,6 +161,8 @@ export async function createApp(origins = loopbackOrigins, options: AppOptions =
         request.log.error(error);
         send("error", { ...errorOf(error), fallback: staticReading(prepared.parsed, prepared.grounding) });
       }
+    } finally {
+      clearInterval(heartbeat);
     }
     reply.raw.end();
   });
