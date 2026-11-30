@@ -66,11 +66,14 @@ p { color: var(--text); }
 .stars-large { width: 2px; height: 2px; filter: drop-shadow(0 0 3px #fff); animation: twinkle 5s ease-in-out infinite alternate-reverse;
   box-shadow: 10vw 15vh var(--a), 27vw 40vh #fff, 45vw 20vh var(--b), 63vw 45vh #fff, 81vw 10vh var(--c), 90vw 55vh var(--a), 20vw 80vh var(--b), 52vw 70vh #fff, 72vw 86vh var(--c); }
 @keyframes twinkle { from { opacity: .3; } to { opacity: 1; } }
-.shooting { position: absolute; left: -15rem; width: 11rem; height: 2px; border-radius: 2px; opacity: 0; }
-.shooting.s1 { top: 8vh; background: linear-gradient(90deg, transparent, var(--a), #fff); transform: rotate(16deg); animation: shoot 8s ease-in infinite; }
-.shooting.s2 { top: 42vh; background: linear-gradient(90deg, transparent, var(--b), #fff); transform: rotate(9deg); animation: shoot 12s ease-in 3s infinite; }
-.shooting.s3 { top: 70vh; background: linear-gradient(90deg, transparent, var(--c), #fff); transform: rotate(-7deg); animation: shoot 15s ease-in 7s infinite; }
-@keyframes shoot { 0%, 80% { left: -15rem; opacity: 0; } 83% { opacity: 1; } 100% { left: 115%; opacity: 0; } }
+.sky-figure { position: absolute; opacity: 0; overflow: visible; animation: sky-fade 18s ease-in-out infinite; }
+.sky-figure line { stroke: var(--a); stroke-width: .8; stroke-opacity: .55; transition: stroke 1.4s; }
+.sky-figure circle { fill: #fff; filter: drop-shadow(0 0 4px var(--b)); }
+.sky-figure.f1 { animation-delay: -4s; animation-duration: 22s; }
+.sky-figure.f2 { animation-delay: -9s; animation-duration: 20s; }
+.sky-figure.f3 { animation-delay: -13s; animation-duration: 24s; }
+.sky-figure.f4 { animation-delay: -2s; animation-duration: 26s; }
+@keyframes sky-fade { 0%, 100% { opacity: 0; } 35%, 60% { opacity: .55; } }
 
 .site-header, main, .site-footer { position: relative; z-index: 1; }
 
@@ -339,5 +342,5 @@ input[aria-invalid="true"] { border-bottom-color: #ff8f8f !important; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
-  .shooting { display: none; }
+  .sky-figure { animation: none; opacity: .3; }
 }
