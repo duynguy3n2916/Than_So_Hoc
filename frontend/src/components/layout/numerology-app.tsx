@@ -96,6 +96,7 @@ export function NumerologyApp() {
         </section>
 
         <div className="results-grid">
+          <div className="sidebar">
           <nav className="topic-nav" aria-label="Chủ đề luận giải">
             <p className="mono nav-label">Chủ đề</p>
             {readerTopics.map((topic, index) => <button key={topic.id} type="button" className="topic-link" aria-pressed={active === topic.id} onClick={() => open(topic.id)}>
@@ -109,6 +110,7 @@ export function NumerologyApp() {
               <span className="mono">{item.symbol}</span><span className="topic-title">{item.title}</span>
             </button>)}
           </nav>
+          </div>
 
           <aside className="stage">
             <Constellation shape={theme.shape} symbol={symbol} />
