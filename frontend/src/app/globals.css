@@ -137,7 +137,7 @@ input[aria-invalid="true"] { border-bottom-color: #ff8f8f !important; }
 
 /* ───────────── Kết quả ───────────── */
 .identity { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 1.5rem 3rem; padding-block: 3.2rem; border-bottom: 1px solid var(--line); }
-.identity-number { font: 400 clamp(7rem, 16vw, 12rem)/.8 var(--serif); animation: flow 6s linear infinite, float 6s ease-in-out infinite alternate; }
+.identity-number { font: 400 clamp(7rem, 16vw, 12rem)/1.15 var(--serif); padding: 0 .08em; margin-block: -.12em; animation: flow 6s linear infinite, float 6s ease-in-out infinite alternate; }
 @keyframes float { to { transform: translateY(-10px); } }
 .identity-text { flex: 1 1 18rem; min-width: 0; }
 .identity-text h1 { margin: .5rem 0 .3rem; font-size: clamp(2.2rem, 4.5vw, 3.2rem); }
