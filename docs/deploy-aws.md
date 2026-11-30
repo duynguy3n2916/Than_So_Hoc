@@ -15,7 +15,7 @@ Làm tay các bước dưới đây một lần. Sau đó mỗi lần push vào 
 
 Làm trong AWS Console, mục Lambda, region Singapore.
 
-1. **Create function**: tên `than-so-hoc-api`, runtime **Node.js 22.x**, architecture **arm64**, để Console tự tạo role có quyền ghi log.
+1. **Create function**: tên `than-so-hoc-api`, runtime **Node.js 26.x**, architecture **arm64**, để Console tự tạo role có quyền ghi log.
 2. **Code**: lần đầu cứ để code mẫu của Console; workflow Backend ở bước 4 sẽ đưa code thật lên. Nếu muốn tự upload, tạo zip trên Linux/macOS/WSL bằng `bash scripts/package-lambda.sh`. Không zip từ Windows Explorer vì sẽ mất quyền chạy của `backend/run.sh`.
 3. **Runtime settings**: handler `backend/run.sh`.
 4. **Configuration > General**: memory 512 MB, timeout 5 phút (300 giây, khớp giới hạn trong code).
@@ -59,7 +59,7 @@ Làm trong AWS Console, mục Lambda, region Singapore.
        "Condition": {
          "StringEquals": {
            "token.actions.githubusercontent.com:aud": "sts.amazonaws.com",
-           "token.actions.githubusercontent.com:sub": "repo:duynguy3n2916/than_so_hoc:ref:refs/heads/main"
+           "token.actions.githubusercontent.com:sub": "repo:duynguy3n2916/Than_So_Hoc:ref:refs/heads/main"
          }
        }
      }]
