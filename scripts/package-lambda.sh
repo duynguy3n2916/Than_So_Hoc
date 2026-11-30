@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Đóng gói backend thành tệp zip cho Lambda (Node.js 22 + Lambda Web Adapter).
+# Đóng gói backend thành tệp zip cho Lambda (Node.js 26 + Lambda Web Adapter).
 # Chạy trên Linux hoặc macOS (GitHub Actions đã chạy sẵn). Không zip từ Windows:
 # zip của Windows làm mất quyền chạy của backend/run.sh và Lambda sẽ không khởi động được.
 #
