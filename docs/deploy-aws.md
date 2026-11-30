@@ -59,12 +59,14 @@ Làm trong AWS Console, mục Lambda, region Singapore.
        "Condition": {
          "StringEquals": {
            "token.actions.githubusercontent.com:aud": "sts.amazonaws.com",
-           "token.actions.githubusercontent.com:sub": "repo:duynguy3n2916/Than_So_Hoc:ref:refs/heads/main"
+           "token.actions.githubusercontent.com:sub": "repo:duynguy3n2916@206742935/Than_So_Hoc@1477546689:ref:refs/heads/main"
          }
        }
      }]
    }
    ```
+
+   GitHub hiện gửi `sub` kèm mã số cố định của chủ repo và của repo (`tên@id`), không còn dạng `repo:duynguy3n2916/Than_So_Hoc:...`. Nếu trust policy dùng dạng cũ, workflow báo `Not authorized to perform sts:AssumeRoleWithWebIdentity`. Giá trị `sub` thật xem được trong CloudTrail > Event history, sự kiện `AssumeRoleWithWebIdentity`, trường `userIdentity.userName`.
 
 3. Gắn inline policy (thay `<ACCOUNT_ID>`, `<BUCKET>`, `<DISTRIBUTION_ID>`):
 
