@@ -7,7 +7,7 @@ import { formatBirthDate, vietnamToday, type CivilDate } from "../../lib/numerol
 import { CalendarPanel } from "../../features/calendar/calendar-panel";
 import { Constellation } from "../../features/cosmos/constellation";
 import { cosmosTheme, paletteStyle } from "../../features/cosmos/themes";
-import { mainTopicIds, ProfileForm, type ProfileInput } from "../../features/profile/profile-form";
+import { ProfileForm, type ProfileInput } from "../../features/profile/profile-form";
 import { ProfileResultsPanel } from "../../features/profile/profile-results";
 import { ReaderPanel, readerTopics, TopicState } from "../../features/reader/reader-panel";
 import { overviewTopic } from "../../features/reader/static-reading";
@@ -28,6 +28,7 @@ export function NumerologyApp() {
   const [calendarPeriod, setCalendarPeriod] = useState<Period>("day");
   const [view, setView] = useState<"lookup" | "results">("lookup");
   const [active, setActive] = useState(overviewTopic.id);
+  const [lastTopic, setLastTopic] = useState(overviewTopic.id);
   const [submission, setSubmission] = useState(0);
   const contentRef = useRef<HTMLDivElement>(null);
 
@@ -47,6 +48,7 @@ export function NumerologyApp() {
     setCalendarDate(now);
     setCalendarPeriod("day");
     setActive(overviewTopic.id);
+    setLastTopic(overviewTopic.id);
     setSubmission((count) => count + 1);
     setView("results");
     window.scrollTo(0, 0);
@@ -54,6 +56,7 @@ export function NumerologyApp() {
 
   function open(id: string) {
     setActive(id);
+    if (!tools.some((item) => item.id === id)) setLastTopic(id);
     requestAnimationFrame(() => {
       const top = contentRef.current?.getBoundingClientRect().top ?? 0;
       if (top < 0) contentRef.current?.scrollIntoView({ block: "start", behavior: "smooth" });
@@ -113,8 +116,8 @@ export function NumerologyApp() {
 
           <div className="content" ref={contentRef}>
             <div hidden={Boolean(tool)}>
-              <ReaderPanel key={submission} profile={profile} birth={input.birth} date={today} activeId={tool ? overviewTopic.id : active}
-                prefetch={[overviewTopic.id, ...mainTopicIds]} number={numberLabel(Math.max(0, topicIndex))} />
+              <ReaderPanel key={submission} profile={profile} birth={input.birth} date={today} activeId={lastTopic}
+                number={numberLabel(Math.max(0, topicIndex))} />
             </div>
             {active === "profile" && <div className="fade-in"><ProfileResultsPanel result={profile} birthDay={input.birth.day} /></div>}
             {active === "calendar" && <div className="fade-in"><CalendarPanel profile={profile} birth={input.birth} date={calendarDate} period={calendarPeriod} onDateChange={setCalendarDate} onPeriodChange={setCalendarPeriod} /></div>}

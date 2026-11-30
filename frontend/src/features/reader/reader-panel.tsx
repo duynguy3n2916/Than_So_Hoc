@@ -11,7 +11,6 @@ export type TopicMeta = { id: string; title: string; symbol: string; intro: stri
 
 export const readerTopics: TopicMeta[] = [overviewTopic, ...topics];
 export const topicMeta = (id: string) => readerTopics.find((item) => item.id === id) ?? overviewTopic;
-const concurrency = 2;
 
 /** Dấu nhỏ cạnh tên chủ đề trong danh sách: đang viết hoặc đã xong. */
 export function TopicState({ profile, birth, date, id }: { profile: ProfileResults; birth: CivilDate; date: CivilDate; id: string }) {
@@ -22,8 +21,8 @@ export function TopicState({ profile, birth, date, id }: { profile: ProfileResul
 }
 
 /** Bài luận giải của một chủ đề. Danh sách chủ đề nằm ở trang ngoài. */
-export function ReaderPanel({ profile, birth, date, activeId, prefetch, number }: {
-  profile: ProfileResults; birth: CivilDate; date: CivilDate; activeId: string; prefetch: string[]; number: string;
+export function ReaderPanel({ profile, birth, date, activeId, number }: {
+  profile: ProfileResults; birth: CivilDate; date: CivilDate; activeId: string; number: string;
 }) {
   const [status, setStatus] = useState<InterpretationStatus | null>(null);
   const bodyOf = (id: string) => readingBody(profile, birth, date, { topicId: id });
@@ -33,14 +32,10 @@ export function ReaderPanel({ profile, birth, date, activeId, prefetch, number }
   useEffect(() => {
     const abort = new AbortController();
     void getInterpretationStatus(abort.signal).then((next) => { if (!abort.signal.aborted) setStatus(next); });
-    // Đọc trước tổng quan và các chủ đề chính, mỗi lúc tối đa hai bài.
-    const queue = [...prefetch];
-    const worker = async () => { for (let id = queue.shift(); id && !abort.signal.aborted; id = queue.shift()) await loadReading(bodyOf(id), offline(id)); };
-    void Promise.all(Array.from({ length: concurrency }, worker));
     return () => abort.abort();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  // Chỉ luận giải chủ đề đang mở. Bài đã viết được giữ lại, mở lại không gọi AI lần nữa.
   useEffect(() => { void loadReading(bodyOf(activeId), offline(activeId)); }, [activeId]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const meta = topicMeta(activeId);

@@ -15,7 +15,7 @@ npm.cmd run dev
 
 Mở [website local](http://127.0.0.1:3000). Khi backend Fastify chạy ở cổng 4000, bài đọc theo chủ đề được lấy qua API. Khi chạy riêng frontend, ứng dụng dùng kho JSON đi kèm. Kho nội dung và nguồn nằm trong `shared/content/` ở cấp dự án.
 
-Sau khi nhập thông tin, trang mở phần **Tổng quan**. Danh sách bên trái gồm 15 chủ đề cùng hai mục **Chỉ số chi tiết** và **Lịch cá nhân**. Mỗi mục có bảng màu và hình chòm sao riêng: khi chuyển mục, nền tinh vân đổi màu và các ngôi sao bay sang hình mới (cấu hình trong `src/features/cosmos/themes.ts`). Ứng dụng gọi backend để luận giải bằng AI từng chủ đề, đọc trước phần tổng quan và bốn chủ đề đầu. Cách bật khóa OpenAI có trong `backend/README.md`. Khi backend chưa bật AI, tab này hiển thị bài đọc ghép từ kho nội dung có sẵn.
+Sau khi nhập thông tin, trang mở phần **Tổng quan**. Danh sách bên trái gồm 15 chủ đề cùng hai mục **Chỉ số chi tiết** và **Lịch cá nhân**. Mỗi mục có bảng màu và hình chòm sao riêng: khi chuyển mục, nền tinh vân đổi màu và các ngôi sao bay sang hình mới (cấu hình trong `src/features/cosmos/themes.ts`). Ứng dụng chỉ gọi AI cho chủ đề bạn đang mở (lúc vào trang là phần Tổng quan). Bài đã viết được giữ lại trong phiên, mở lại không gọi lần nữa. Cách bật khóa OpenAI có trong `backend/README.md`. Khi backend chưa bật AI, tab này hiển thị bài đọc ghép từ kho nội dung có sẵn.
 
 ## Kiểm tra
 

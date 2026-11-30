@@ -1,7 +1,6 @@
 import { useState, type FormEvent } from "react";
 import { namePartLabels, normalizedLetters, splitName, validName, validNameParts, type NameParts } from "../../lib/numerology/calculate";
 import { formatISODate, parseBirthDate, vietnamToday, type CivilDate } from "../../lib/numerology/date";
-import { topics } from "../../content/readings/content";
 
 /** Tự chèn dấu "/" khi người dùng chỉ gõ số, ví dụ 12041999 → 12/04/1999. */
 export function formatBirthInput(value: string) {
@@ -13,8 +12,6 @@ export function formatBirthInput(value: string) {
 
 export type ProfileInput = { name: string; birthText: string; parts: NameParts; consonantY: number[]; birth: CivilDate };
 const nameKeys = ["surname", "middle", "given"] as const;
-
-export const mainTopicIds = topics.slice(0, 4).map((topic) => topic.id);
 
 export function ProfileForm({ initial, onSubmit }: { initial?: ProfileInput; onSubmit: (input: ProfileInput) => void }) {
   const [name, setName] = useState(initial?.name ?? "");

@@ -131,10 +131,16 @@ test("luận giải AI chỉ gửi các con số, hiện dần từng câu và g
   await expect(page.getByText("Đoạn nguồn về Linh hồn 6.")).toBeVisible();
   await expect(page.getByText("Nhận định trong và ngoài.")).toBeVisible();
   await expect(page.getByText("Việc một")).toBeVisible();
-  await expect.poll(() => bodies.length).toBe(5);
-  await page.getByRole("navigation", { name: "Chủ đề luận giải" }).getByRole("button", { name: /Tiền bạc/ }).click();
+  // Lúc vào trang chỉ luận giải phần Tổng quan; chủ đề khác chỉ gọi khi được mở.
+  await page.waitForTimeout(500);
+  expect(bodies).toHaveLength(1);
+  const nav = page.getByRole("navigation", { name: "Chủ đề luận giải" });
+  await nav.getByRole("button", { name: /Tiền bạc/ }).click();
   await expect(page.getByText("Ý chính money")).toBeVisible();
-  expect(bodies).toHaveLength(6);
+  expect(bodies).toHaveLength(2);
+  await nav.getByRole("button", { name: /Tổng quan/ }).click();
+  await expect(page.getByText("Ý chính overview")).toBeVisible();
+  expect(bodies).toHaveLength(2);
   await page.getByRole("navigation", { name: "Công cụ" }).getByRole("button", { name: "Lịch cá nhân" }).click();
   await expect(page.getByText("Ý chính day")).toBeVisible();
   expect(bodies.some((body) => /Hồng|Yến|Do Hong|2000|"year":2000/.test(body))).toBe(false);
