@@ -1,0 +1,82 @@
+{
+  "calculation": {
+    "label": "World Numerology · Công thức của Hans Decoz",
+    "url": "https://www.worldnumerology.com/do-your-own-reading/"
+  },
+  "lifePath": {
+    "label": "World Numerology · 5 chỉ số cốt lõi",
+    "url": "https://www.worldnumerology.com/numerology-articles/numerology-core-numbers.html"
+  },
+  "expression": {
+    "label": "World Numerology · Sứ mệnh",
+    "url": "https://www.worldnumerology.com/numerology-expression/"
+  },
+  "soulUrge": {
+    "label": "World Numerology · Linh hồn",
+    "url": "https://www.worldnumerology.com/numerology-soul-urge/"
+  },
+  "personality": {
+    "label": "World Numerology · Nhân cách",
+    "url": "https://www.worldnumerology.com/numerology-personality/"
+  },
+  "birthday": {
+    "label": "World Numerology · Ngày sinh 1–31",
+    "url": "https://www.worldnumerology.com/numerology-birthday-numbers/"
+  },
+  "attitude": {
+    "label": "World Numerology · Số Thái độ",
+    "url": "https://www.worldnumerology.com/numerology-sun-numbers/"
+  },
+  "maturity": {
+    "label": "World Numerology · Chỉ số Trưởng thành",
+    "url": "https://www.worldnumerology.com/numerology-articles/numerology-maturity-number.html"
+  },
+  "balance": {
+    "label": "World Numerology · Cân bằng",
+    "url": "https://www.worldnumerology.com/numerology-balance-number/"
+  },
+  "digits": {
+    "label": "World Numerology · Ý nghĩa số 1–9",
+    "url": "https://www.worldnumerology.com/numerology-single-digit-numbers/"
+  },
+  "masters": {
+    "label": "World Numerology · Số 11, 22 và 33",
+    "url": "https://www.worldnumerology.com/numerology-master-numbers/"
+  },
+  "day": {
+    "label": "World Numerology · Ngày cá nhân",
+    "url": "https://www.worldnumerology.com/free-forecasts/daily-number-forecast/"
+  },
+  "month": {
+    "label": "World Numerology · Tháng cá nhân",
+    "url": "https://www.worldnumerology.com/free-forecasts/monthly-numerology-forecast.html"
+  },
+  "year": {
+    "label": "World Numerology · Năm cá nhân",
+    "url": "https://www.worldnumerology.com/personal-numerology-forecast/"
+  },
+  "who": {
+    "label": "WHO · Vận động thể chất",
+    "url": "https://www.who.int/publications/i/item/9789240015128"
+  },
+  "cdc": {
+    "label": "CDC · Giấc ngủ",
+    "url": "https://www.cdc.gov/sleep/about/"
+  },
+  "unicef": {
+    "label": "UNICEF · Giao tiếp với trẻ nhỏ",
+    "url": "https://www.unicef.org/lac/en/parenting-lac/nurturing-care/how-communicate-effectively-young-child"
+  },
+  "onet": {
+    "label": "O*NET · Tra cứu nghề và kỹ năng",
+    "url": "https://www.dol.gov/agencies/eta/onet"
+  },
+  "cfpb": {
+    "label": "CFPB · Công cụ lập ngân sách",
+    "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/"
+  },
+  "site": {
+    "label": "Bản Đồ Số · Quy ước đọc của website",
+    "url": ""
+  }
+}

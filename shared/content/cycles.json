@@ -1,0 +1,35 @@
+{
+  "day": [
+    { "title": "Bắt đầu từ một việc", "body": "Chọn một việc bạn chủ động làm được hôm nay. Bước đầu nên đủ nhỏ để thực hiện trong lịch hiện tại.", "prompt": "Một việc bạn có thể mở đầu ngay là gì?" },
+    { "title": "Dành chỗ để lắng nghe", "body": "Dành một cuộc trò chuyện để lắng nghe trọn vẹn. Hỏi lại điều bạn hiểu trước khi chuyển sang đề xuất của mình.", "prompt": "Ai đang có điều muốn bạn nghe kỹ hơn?" },
+    { "title": "Nói rõ ý muốn chia sẻ", "body": "Chọn một ý tưởng hoặc cảm xúc để diễn đạt bằng vài câu. Bạn có thể thử viết nháp trước khi chia sẻ.", "prompt": "Điều gì bạn đang nghĩ nhưng chưa nói ra?" },
+    { "title": "Hoàn thành một việc dang dở", "body": "Dành một khoảng thời gian vừa sức để làm rõ bước tiếp theo của việc đang tồn đọng. Hoàn thành một phần cụ thể rồi ghi lại phần còn lại.", "prompt": "Bước nhỏ nào giúp công việc gọn hơn hôm nay?" },
+    { "title": "Thử một cách khác", "body": "Thử đổi cách tiếp cận một việc quen thuộc và để ý xem cách mới giúp được gì. Chọn việc có thể quay lại cách cũ dễ dàng.", "prompt": "Việc nào bạn có thể thử làm khác đi hôm nay?" },
+    { "title": "Quan tâm bằng một việc cụ thể", "body": "Hỏi một người thân hoặc đồng nghiệp xem họ cần hỗ trợ ở đâu. Dành một phần thời gian phù hợp với khả năng của bạn.", "prompt": "Ai có thể hưởng lợi từ một lời hỏi thăm hôm nay?" },
+    { "title": "Dành một khoảng yên tĩnh", "body": "Dành ít phút để quan sát hoặc viết về một điều đang khiến bạn băn khoăn. Ghi riêng điều đã biết và điều cần tìm hiểu thêm.", "prompt": "Bạn đang cần thêm thông tin về điều gì?" },
+    { "title": "Làm rõ kết quả mong muốn", "body": "Chọn một việc đang làm và xác định dấu hiệu cho thấy nó đã hoàn thành. Trao đổi sớm với người cùng phụ trách.", "prompt": "Bạn sẽ biết việc này đã xong bằng cách nào?" },
+    { "title": "Khép lại một việc nhỏ", "body": "Xem lại một cam kết, một món đồ hoặc một việc đang để dở. Chọn xử lý, chuyển giao hoặc dành một mốc rõ ràng để quay lại.", "prompt": "Điều gì có thể được khép lại hôm nay?" }
+  ],
+  "month": [
+    { "title": "Một hướng mới", "body": "Dùng tháng này để thử một hướng đã cân nhắc. Chọn một thử nghiệm nhỏ và đặt ngày xem lại để quyết định nên tiếp tục thế nào.", "prompt": "Bạn muốn có trải nghiệm thực tế với ý tưởng nào?" },
+    { "title": "Hợp tác và kiên nhẫn", "body": "Chọn một mối quan hệ hoặc công việc đang cần thêm sự phối hợp. Hẹn một cuộc trao đổi và thống nhất cách theo dõi tiến độ cùng nhau.", "prompt": "Sự hợp tác nào cần thêm thời gian và kỳ vọng rõ ràng?" },
+    { "title": "Biểu đạt và kết nối", "body": "Chọn một hoạt động để thể hiện ý tưởng của mình đều đặn. Giữ lịch vừa sức và tìm người có thể góp ý cụ thể.", "prompt": "Bạn muốn chia sẻ điều gì thường xuyên hơn tháng này?" },
+    { "title": "Sắp xếp lại thói quen", "body": "Nhìn lại lịch sinh hoạt hoặc quy trình đang làm bạn mất thời gian. Cải thiện từng phần và quan sát sự thay đổi sau vài tuần.", "prompt": "Thói quen nào đáng xây nền từ tháng này?" },
+    { "title": "Khám phá có chủ đích", "body": "Chọn vài trải nghiệm mới hợp với thời gian của bạn. Cuối tháng, ghi lại điều đáng giữ và điều có thể để lại.", "prompt": "Trải nghiệm nào sẽ giúp bạn hiểu rõ sở thích của mình?" },
+    { "title": "Chăm sóc và san sẻ", "body": "Xem lại các trách nhiệm trong nhà hoặc trong nhóm. Trò chuyện về việc phân chia công bằng và chừa thời gian cho nhu cầu của mình.", "prompt": "Việc chăm sóc nào có thể chia sẻ với người khác?" },
+    { "title": "Học sâu một điều", "body": "Dành thời gian đều đặn để nghiên cứu một câu hỏi, đọc tài liệu hoặc suy ngẫm. Ghi lại điều đã thay đổi trong cách bạn nhìn vấn đề.", "prompt": "Bạn muốn dành thêm chiều sâu cho câu hỏi nào?" },
+    { "title": "Quản lý nguồn lực", "body": "Chọn một mục tiêu có thể theo dõi và xem thời gian, tiền bạc hoặc sự hỗ trợ đang được phân bổ ra sao. Điều chỉnh dựa trên những gì quan sát được.", "prompt": "Nguồn lực nào đang cần được phân bổ rõ hơn?" },
+    { "title": "Tổng kết và thu gọn", "body": "Xem lại các việc đã hoàn thành và những việc còn chiếm chỗ. Chọn việc nên kết thúc, bàn giao hoặc để sang kỳ sau với lý do rõ ràng.", "prompt": "Bạn muốn khép việc gì trước khi sang tháng mới?" }
+  ],
+  "year": [
+    { "title": "Mở đầu một chu kỳ", "body": "Năm 1 mở đầu chu kỳ chín năm trong cách đọc này. Dành thời gian chọn một hướng mình thật sự muốn thử, rồi đặt các mốc để đánh giá.", "prompt": "Cuối năm, bạn muốn thấy bước khởi đầu nào đã thành hình?" },
+    { "title": "Xây quan hệ hợp tác", "body": "Năm 2 đặt trọng tâm vào kiên nhẫn, quan hệ và công việc làm chung. Dành thời gian làm rõ cách phối hợp thay vì chạy theo kết quả nhanh.", "prompt": "Ai là người bạn muốn xây dựng sự tin cậy trong năm?" },
+    { "title": "Phát triển tiếng nói riêng", "body": "Năm 3 gợi ý dành chỗ cho sáng tạo và biểu đạt. Chọn một phương tiện giúp bạn chia sẻ điều có ý nghĩa và dành thời gian thực hành.", "prompt": "Bạn muốn diễn đạt điều gì bằng tiếng nói của mình?" },
+    { "title": "Củng cố nền tảng dài hạn", "body": "Năm 4 tập trung vào việc xây hệ thống, kỹ năng và thói quen có thể duy trì. Chia mục tiêu thành các mốc vừa sức và điều chỉnh khi bối cảnh thay đổi.", "prompt": "Nền tảng nào sẽ giúp những năm tới của bạn nhẹ hơn?" },
+    { "title": "Khám phá hướng đi mới", "body": "Năm 5 gợi mở sự thay đổi và nhu cầu thử nghiệm. Chọn vài trải nghiệm có chủ đích và dành thời gian đánh giá chúng trước khi cam kết lâu dài.", "prompt": "Bạn muốn thử điều gì mà vẫn có thể điều chỉnh hướng?" },
+    { "title": "Nuôi dưỡng điều quan trọng", "body": "Năm 6 đưa sự chú ý về gia đình, cộng đồng và các cam kết. Xem lại cách dành thời gian cho những người quan trọng, kể cả bản thân.", "prompt": "Cam kết nào đáng được chăm sóc đều đặn trong năm?" },
+    { "title": "Chiêm nghiệm và đào sâu", "body": "Năm 7 hướng đến học hỏi, tự quan sát và chọn điều đáng tìm hiểu. Xây thói quen ghi nhận câu hỏi của mình và xem lại sau mỗi giai đoạn.", "prompt": "Bạn muốn hiểu sâu hơn điều gì trước khi quyết định bước tiếp?" },
+    { "title": "Dẫn dắt và chịu trách nhiệm", "body": "Năm 8 đặt trọng tâm vào trách nhiệm, cách dùng nguồn lực và kết quả. Xác định rõ thước đo thành công và ảnh hưởng của các quyết định lên người khác.", "prompt": "Bạn muốn sử dụng thời gian và nguồn lực cho mục tiêu nào?" },
+    { "title": "Hoàn tất chu kỳ", "body": "Năm 9 là giai đoạn tổng kết trong chu kỳ chín năm. Xem điều gì đáng mang theo, điều gì nên hoàn thành và điều gì có thể bàn giao.", "prompt": "Bạn muốn khép lại giai đoạn này với bài học nào?" }
+  ]
+}

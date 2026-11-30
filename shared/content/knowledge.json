@@ -1,0 +1,1398 @@
+{
+ "version": 2,
+ "note": "Kho tri thức v2. Mỗi đoạn có nguồn (mã trong references.json) và trạng thái duyệt: draft = biên soạn, chờ người duyệt; reviewed = đã duyệt.",
+ "topicAspects": {
+  "overview": [
+   "core",
+   "gift",
+   "shadow"
+  ],
+  "love": [
+   "relate",
+   "inner"
+  ],
+  "family": [
+   "relate",
+   "shadow"
+  ],
+  "friends": [
+   "relate",
+   "gift"
+  ],
+  "communication": [
+   "relate",
+   "gift"
+  ],
+  "career": [
+   "work",
+   "gift"
+  ],
+  "leadership": [
+   "work",
+   "shadow"
+  ],
+  "learning": [
+   "work",
+   "growth"
+  ],
+  "money": [
+   "work",
+   "shadow"
+  ],
+  "health": [
+   "inner",
+   "shadow"
+  ],
+  "emotions": [
+   "inner",
+   "relate"
+  ],
+  "habits": [
+   "inner",
+   "growth"
+  ],
+  "creativity": [
+   "gift",
+   "inner"
+  ],
+  "personality": [
+   "core",
+   "gift",
+   "shadow"
+  ],
+  "values": [
+   "core",
+   "growth"
+  ],
+  "growth": [
+   "growth",
+   "shadow"
+  ]
+ },
+ "passages": [
+  {
+   "id": "so-1-core",
+   "tags": [
+    "n:1",
+    "aspect:core"
+   ],
+   "label": "Số 1 · Bản chất",
+   "text": "Số 1 mang năng lượng khởi đầu: tự đứng ra, tự quyết và mở đường. Người mang số này thường thấy rõ mình muốn gì và không thích chờ người khác cho phép.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-1-gift",
+   "tags": [
+    "n:1",
+    "aspect:gift"
+   ],
+   "label": "Số 1 · Thế mạnh",
+   "text": "Thế mạnh của số 1 là sự quyết đoán, can đảm thử điều chưa ai làm và khả năng tự thúc đẩy bản thân mà không cần ai nhắc.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-1-shadow",
+   "tags": [
+    "n:1",
+    "aspect:shadow"
+   ],
+   "label": "Số 1 · Điểm cần để ý",
+   "text": "Mặt cần để ý của số 1 là dễ nóng vội, khó nhờ giúp đỡ và có lúc áp ý mình lên người khác khi bị thách thức.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-1-relate",
+   "tags": [
+    "n:1",
+    "aspect:relate"
+   ],
+   "label": "Số 1 · Quan hệ",
+   "text": "Trong quan hệ, số 1 cần được tôn trọng sự độc lập. Họ thể hiện tình cảm bằng hành động chủ động, và học được nhiều khi tập hỏi ý người kia trước khi quyết.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-1-work",
+   "tags": [
+    "n:1",
+    "aspect:work"
+   ],
+   "label": "Số 1 · Công việc",
+   "text": "Trong công việc, số 1 hợp vai trò mở đầu dự án, tự chủ hoặc dẫn dắt. Họ dễ chán khi phải làm theo quy trình cứng mà không có tiếng nói.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-1-inner",
+   "tags": [
+    "n:1",
+    "aspect:inner"
+   ],
+   "label": "Số 1 · Cảm xúc và nhịp sống",
+   "text": "Về cảm xúc, số 1 thường giữ vẻ mạnh mẽ và ngại để lộ lúc yếu lòng. Nhịp làm việc dồn dập dễ khiến họ bỏ qua tín hiệu mệt của cơ thể.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-1-growth",
+   "tags": [
+    "n:1",
+    "aspect:growth"
+   ],
+   "label": "Số 1 · Bài học",
+   "text": "Bài học của số 1 là kết hợp độc lập với hợp tác: vẫn tự quyết, nhưng biết lắng nghe và chia sẻ thành quả.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-2-core",
+   "tags": [
+    "n:2",
+    "aspect:core"
+   ],
+   "label": "Số 2 · Bản chất",
+   "text": "Số 2 mang năng lượng kết nối: nhạy cảm, tinh tế và hướng tới sự hòa hợp. Họ cảm nhận rõ không khí xung quanh và tâm trạng người khác.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-2-gift",
+   "tags": [
+    "n:2",
+    "aspect:gift"
+   ],
+   "label": "Số 2 · Thế mạnh",
+   "text": "Thế mạnh của số 2 là khả năng lắng nghe, hòa giải, nhìn ra chi tiết nhỏ và làm việc nhóm kiên nhẫn.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-2-shadow",
+   "tags": [
+    "n:2",
+    "aspect:shadow"
+   ],
+   "label": "Số 2 · Điểm cần để ý",
+   "text": "Mặt cần để ý của số 2 là dễ nhường nhịn quá mức, ngại va chạm và để cảm xúc của người khác quyết định thay mình.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-2-relate",
+   "tags": [
+    "n:2",
+    "aspect:relate"
+   ],
+   "label": "Số 2 · Quan hệ",
+   "text": "Trong quan hệ, số 2 trân trọng sự gần gũi, lời nói dịu dàng và những cử chỉ quan tâm nhỏ. Họ cần học cách nói thẳng nhu cầu thay vì chờ người kia tự hiểu.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-2-work",
+   "tags": [
+    "n:2",
+    "aspect:work"
+   ],
+   "label": "Số 2 · Công việc",
+   "text": "Trong công việc, số 2 tỏa sáng ở vai trò hỗ trợ, điều phối, tư vấn hoặc nơi cần sự tỉ mỉ. Môi trường căng thẳng, cạnh tranh gay gắt dễ làm họ hao sức.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-2-inner",
+   "tags": [
+    "n:2",
+    "aspect:inner"
+   ],
+   "label": "Số 2 · Cảm xúc và nhịp sống",
+   "text": "Về cảm xúc, số 2 dễ hấp thụ căng thẳng của người khác. Khoảng lặng và không gian yên bình giúp họ lấy lại cân bằng.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-2-growth",
+   "tags": [
+    "n:2",
+    "aspect:growth"
+   ],
+   "label": "Số 2 · Bài học",
+   "text": "Bài học của số 2 là giữ được tiếng nói riêng trong khi vẫn hòa hợp, và hiểu rằng nói “không” đúng lúc cũng là cách giữ quan hệ lành mạnh.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-3-core",
+   "tags": [
+    "n:3",
+    "aspect:core"
+   ],
+   "label": "Số 3 · Bản chất",
+   "text": "Số 3 mang năng lượng biểu đạt: sáng tạo, vui vẻ và giàu trí tưởng tượng. Họ cần được nói, viết, vẽ hoặc thể hiện mình theo cách nào đó.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-3-gift",
+   "tags": [
+    "n:3",
+    "aspect:gift"
+   ],
+   "label": "Số 3 · Thế mạnh",
+   "text": "Thế mạnh của số 3 là sự lạc quan, khả năng truyền cảm hứng, kể chuyện cuốn hút và tìm niềm vui trong việc thường ngày.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-3-shadow",
+   "tags": [
+    "n:3",
+    "aspect:shadow"
+   ],
+   "label": "Số 3 · Điểm cần để ý",
+   "text": "Mặt cần để ý của số 3 là dễ phân tán, bỏ dở giữa chừng, và có lúc dùng sự vui vẻ để né cảm xúc khó.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-3-relate",
+   "tags": [
+    "n:3",
+    "aspect:relate"
+   ],
+   "label": "Số 3 · Quan hệ",
+   "text": "Trong quan hệ, số 3 cần sự vui vẻ, được trò chuyện và được khen ngợi chân thành. Họ thể hiện tình cảm bằng lời nói và sự hài hước.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-3-work",
+   "tags": [
+    "n:3",
+    "aspect:work"
+   ],
+   "label": "Số 3 · Công việc",
+   "text": "Trong công việc, số 3 hợp lĩnh vực sáng tạo, truyền thông, giảng dạy hoặc nơi cần giao tiếp nhiều. Công việc lặp lại đơn điệu dễ làm họ mất hứng.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-3-inner",
+   "tags": [
+    "n:3",
+    "aspect:inner"
+   ],
+   "label": "Số 3 · Cảm xúc và nhịp sống",
+   "text": "Về cảm xúc, số 3 lên xuống nhanh. Viết ra hoặc nói ra điều đang nghĩ giúp họ xử lý cảm xúc tốt hơn là giữ trong lòng.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-3-growth",
+   "tags": [
+    "n:3",
+    "aspect:growth"
+   ],
+   "label": "Số 3 · Bài học",
+   "text": "Bài học của số 3 là biến cảm hứng thành thành quả bằng sự tập trung và kỷ luật vừa đủ.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-4-core",
+   "tags": [
+    "n:4",
+    "aspect:core"
+   ],
+   "label": "Số 4 · Bản chất",
+   "text": "Số 4 mang năng lượng xây nền: thực tế, ngăn nắp và bền bỉ. Họ tin vào làm từng bước chắc chắn hơn là đi đường tắt.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-4-gift",
+   "tags": [
+    "n:4",
+    "aspect:gift"
+   ],
+   "label": "Số 4 · Thế mạnh",
+   "text": "Thế mạnh của số 4 là sự đáng tin cậy, khả năng tổ chức, kiên nhẫn với việc khó và biến kế hoạch thành kết quả cụ thể.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-4-shadow",
+   "tags": [
+    "n:4",
+    "aspect:shadow"
+   ],
+   "label": "Số 4 · Điểm cần để ý",
+   "text": "Mặt cần để ý của số 4 là dễ cứng nhắc, ngại thay đổi và tự gánh quá nhiều vì nghĩ chỉ mình làm mới chắc.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-4-relate",
+   "tags": [
+    "n:4",
+    "aspect:relate"
+   ],
+   "label": "Số 4 · Quan hệ",
+   "text": "Trong quan hệ, số 4 thể hiện tình cảm bằng sự có mặt ổn định và việc làm cụ thể. Họ cần sự chân thật, rõ ràng và lời hứa được giữ.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-4-work",
+   "tags": [
+    "n:4",
+    "aspect:work"
+   ],
+   "label": "Số 4 · Công việc",
+   "text": "Trong công việc, số 4 hợp vai trò cần hệ thống, quy trình, kỹ thuật, tài chính hoặc quản lý vận hành.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-4-inner",
+   "tags": [
+    "n:4",
+    "aspect:inner"
+   ],
+   "label": "Số 4 · Cảm xúc và nhịp sống",
+   "text": "Về cảm xúc, số 4 thường giữ bình tĩnh bên ngoài nhưng dễ tích căng thẳng khi mọi thứ ngoài kế hoạch. Thói quen đều đặn giúp họ thấy an toàn.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-4-growth",
+   "tags": [
+    "n:4",
+    "aspect:growth"
+   ],
+   "label": "Số 4 · Bài học",
+   "text": "Bài học của số 4 là giữ kỷ luật nhưng cho phép sự linh hoạt, và biết nghỉ ngơi như một phần của kế hoạch.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-5-core",
+   "tags": [
+    "n:5",
+    "aspect:core"
+   ],
+   "label": "Số 5 · Bản chất",
+   "text": "Số 5 mang năng lượng tự do và thay đổi: ham trải nghiệm, linh hoạt và tò mò. Họ học nhanh nhất khi được tự mình thử.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-5-gift",
+   "tags": [
+    "n:5",
+    "aspect:gift"
+   ],
+   "label": "Số 5 · Thế mạnh",
+   "text": "Thế mạnh của số 5 là khả năng thích nghi, giao tiếp linh hoạt, dám thay đổi và mang lại sinh khí cho tập thể.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-5-shadow",
+   "tags": [
+    "n:5",
+    "aspect:shadow"
+   ],
+   "label": "Số 5 · Điểm cần để ý",
+   "text": "Mặt cần để ý của số 5 là dễ bồn chồn, thiếu kiên nhẫn với cam kết dài và có thể sa vào thói quen quá đà.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-5-relate",
+   "tags": [
+    "n:5",
+    "aspect:relate"
+   ],
+   "label": "Số 5 · Quan hệ",
+   "text": "Trong quan hệ, số 5 cần không gian riêng và sự mới mẻ. Họ gắn bó hơn khi được tin tưởng thay vì bị kiểm soát.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-5-work",
+   "tags": [
+    "n:5",
+    "aspect:work"
+   ],
+   "label": "Số 5 · Công việc",
+   "text": "Trong công việc, số 5 hợp môi trường năng động, di chuyển, bán hàng, truyền thông hoặc nơi mỗi ngày một khác.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-5-inner",
+   "tags": [
+    "n:5",
+    "aspect:inner"
+   ],
+   "label": "Số 5 · Cảm xúc và nhịp sống",
+   "text": "Về cảm xúc, số 5 dễ thấy ngột ngạt khi bị bó buộc. Vận động và thay đổi không gian giúp họ giải tỏa.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-5-growth",
+   "tags": [
+    "n:5",
+    "aspect:growth"
+   ],
+   "label": "Số 5 · Bài học",
+   "text": "Bài học của số 5 là tìm tự do bên trong cam kết: chọn điều đáng gắn bó và vẫn giữ tinh thần khám phá.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-6-core",
+   "tags": [
+    "n:6",
+    "aspect:core"
+   ],
+   "label": "Số 6 · Bản chất",
+   "text": "Số 6 mang năng lượng chăm sóc và trách nhiệm: hướng về gia đình, cộng đồng và cái đẹp hài hòa.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-6-gift",
+   "tags": [
+    "n:6",
+    "aspect:gift"
+   ],
+   "label": "Số 6 · Thế mạnh",
+   "text": "Thế mạnh của số 6 là sự tận tâm, khả năng nâng đỡ người khác, tạo không gian ấm áp và giữ cam kết.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-6-shadow",
+   "tags": [
+    "n:6",
+    "aspect:shadow"
+   ],
+   "label": "Số 6 · Điểm cần để ý",
+   "text": "Mặt cần để ý của số 6 là dễ ôm việc của người khác, kỳ vọng mọi thứ hoàn hảo và quên chăm sóc chính mình.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-6-relate",
+   "tags": [
+    "n:6",
+    "aspect:relate"
+   ],
+   "label": "Số 6 · Quan hệ",
+   "text": "Trong quan hệ, số 6 thể hiện tình cảm bằng sự chăm lo và hy sinh. Họ cần được ghi nhận, và cần học cách để người kia tự chịu trách nhiệm phần của họ.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-6-work",
+   "tags": [
+    "n:6",
+    "aspect:work"
+   ],
+   "label": "Số 6 · Công việc",
+   "text": "Trong công việc, số 6 hợp các nghề chăm sóc, giáo dục, tư vấn, thiết kế hoặc nơi phục vụ con người.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-6-inner",
+   "tags": [
+    "n:6",
+    "aspect:inner"
+   ],
+   "label": "Số 6 · Cảm xúc và nhịp sống",
+   "text": "Về cảm xúc, số 6 dễ mệt vì lo cho quá nhiều người. Khi ranh giới rõ, họ chăm sóc người khác bền hơn.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-6-growth",
+   "tags": [
+    "n:6",
+    "aspect:growth"
+   ],
+   "label": "Số 6 · Bài học",
+   "text": "Bài học của số 6 là cho đi mà không kiểm soát, và chấp nhận rằng mọi thứ không cần hoàn hảo mới đáng quý.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-7-core",
+   "tags": [
+    "n:7",
+    "aspect:core"
+   ],
+   "label": "Số 7 · Bản chất",
+   "text": "Số 7 mang năng lượng chiêm nghiệm: thích tìm hiểu tận gốc, tin vào phân tích và trực giác, cần thời gian ở một mình.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-7-gift",
+   "tags": [
+    "n:7",
+    "aspect:gift"
+   ],
+   "label": "Số 7 · Thế mạnh",
+   "text": "Thế mạnh của số 7 là chiều sâu suy nghĩ, khả năng nghiên cứu, nhìn ra điều người khác bỏ qua và sự độc lập trong nhận định.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-7-shadow",
+   "tags": [
+    "n:7",
+    "aspect:shadow"
+   ],
+   "label": "Số 7 · Điểm cần để ý",
+   "text": "Mặt cần để ý của số 7 là dễ khép mình, hoài nghi quá mức và khó chia sẻ cảm xúc thật.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-7-relate",
+   "tags": [
+    "n:7",
+    "aspect:relate"
+   ],
+   "label": "Số 7 · Quan hệ",
+   "text": "Trong quan hệ, số 7 cần sự tin tưởng và không gian riêng. Họ mở lòng chậm nhưng sâu, và quý những cuộc trò chuyện có chiều sâu hơn là xã giao.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-7-work",
+   "tags": [
+    "n:7",
+    "aspect:work"
+   ],
+   "label": "Số 7 · Công việc",
+   "text": "Trong công việc, số 7 hợp nghiên cứu, phân tích, kỹ thuật, viết lách hoặc lĩnh vực cần chuyên môn sâu.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-7-inner",
+   "tags": [
+    "n:7",
+    "aspect:inner"
+   ],
+   "label": "Số 7 · Cảm xúc và nhịp sống",
+   "text": "Về cảm xúc, số 7 xử lý mọi thứ trong đầu trước khi nói ra. Thiếu thời gian yên tĩnh khiến họ dễ căng thẳng và xa cách.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-7-growth",
+   "tags": [
+    "n:7",
+    "aspect:growth"
+   ],
+   "label": "Số 7 · Bài học",
+   "text": "Bài học của số 7 là tin tưởng người khác đủ để chia sẻ, và đưa hiểu biết của mình vào đời sống thực.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-8-core",
+   "tags": [
+    "n:8",
+    "aspect:core"
+   ],
+   "label": "Số 8 · Bản chất",
+   "text": "Số 8 mang năng lượng của nguồn lực và thành tựu: hướng tới kết quả, quản lý, quyền hạn và giá trị vật chất.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-8-gift",
+   "tags": [
+    "n:8",
+    "aspect:gift"
+   ],
+   "label": "Số 8 · Thế mạnh",
+   "text": "Thế mạnh của số 8 là tầm nhìn tổ chức, khả năng điều phối nguồn lực, quyết đoán và chịu được áp lực lớn.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-8-shadow",
+   "tags": [
+    "n:8",
+    "aspect:shadow"
+   ],
+   "label": "Số 8 · Điểm cần để ý",
+   "text": "Mặt cần để ý của số 8 là dễ đặt công việc và thành tích lên trên cảm xúc, hoặc đo giá trị bản thân bằng kết quả.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-8-relate",
+   "tags": [
+    "n:8",
+    "aspect:relate"
+   ],
+   "label": "Số 8 · Quan hệ",
+   "text": "Trong quan hệ, số 8 thể hiện tình cảm bằng việc bảo bọc và lo cho tương lai. Họ cần học cách thể hiện sự mềm mỏng và dành thời gian không gắn với mục tiêu.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-8-work",
+   "tags": [
+    "n:8",
+    "aspect:work"
+   ],
+   "label": "Số 8 · Công việc",
+   "text": "Trong công việc, số 8 hợp quản lý, kinh doanh, tài chính hoặc vai trò chịu trách nhiệm về kết quả.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-8-inner",
+   "tags": [
+    "n:8",
+    "aspect:inner"
+   ],
+   "label": "Số 8 · Cảm xúc và nhịp sống",
+   "text": "Về cảm xúc, số 8 thường chịu đựng giỏi nên dễ quá sức. Việc thả lỏng kiểm soát một chút giúp họ hồi phục.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-8-growth",
+   "tags": [
+    "n:8",
+    "aspect:growth"
+   ],
+   "label": "Số 8 · Bài học",
+   "text": "Bài học của số 8 là dùng sức mạnh và nguồn lực một cách công bằng, cân bằng giữa vật chất và tinh thần.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-9-core",
+   "tags": [
+    "n:9",
+    "aspect:core"
+   ],
+   "label": "Số 9 · Bản chất",
+   "text": "Số 9 mang năng lượng hoàn tất và bao dung: nhìn bức tranh lớn, quan tâm tới lợi ích chung và giàu lòng trắc ẩn.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-9-gift",
+   "tags": [
+    "n:9",
+    "aspect:gift"
+   ],
+   "label": "Số 9 · Thế mạnh",
+   "text": "Thế mạnh của số 9 là sự rộng lượng, khả năng thấu hiểu nhiều kiểu người, tinh thần phục vụ và tầm nhìn lý tưởng.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-9-shadow",
+   "tags": [
+    "n:9",
+    "aspect:shadow"
+   ],
+   "label": "Số 9 · Điểm cần để ý",
+   "text": "Mặt cần để ý của số 9 là dễ ôm đồm, khó buông bỏ chuyện cũ, hoặc thất vọng khi thực tế không như lý tưởng.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-9-relate",
+   "tags": [
+    "n:9",
+    "aspect:relate"
+   ],
+   "label": "Số 9 · Quan hệ",
+   "text": "Trong quan hệ, số 9 cho đi rộng rãi và cần cảm thấy mình có ích. Họ học được nhiều khi để người khác chăm sóc lại mình.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-9-work",
+   "tags": [
+    "n:9",
+    "aspect:work"
+   ],
+   "label": "Số 9 · Công việc",
+   "text": "Trong công việc, số 9 hợp lĩnh vực nhân văn, giáo dục, nghệ thuật, cộng đồng hoặc công việc có ý nghĩa xã hội.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-9-inner",
+   "tags": [
+    "n:9",
+    "aspect:inner"
+   ],
+   "label": "Số 9 · Cảm xúc và nhịp sống",
+   "text": "Về cảm xúc, số 9 cảm nhận sâu và dễ mang nỗi buồn của người khác. Khép lại từng giai đoạn giúp họ nhẹ lòng.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-9-growth",
+   "tags": [
+    "n:9",
+    "aspect:growth"
+   ],
+   "label": "Số 9 · Bài học",
+   "text": "Bài học của số 9 là biết buông những gì đã xong và cho đi mà vẫn giữ năng lượng cho bản thân.",
+   "source": "digits",
+   "status": "draft"
+  },
+  {
+   "id": "so-11-core",
+   "tags": [
+    "n:11",
+    "aspect:core"
+   ],
+   "label": "Số 11 · Bản chất",
+   "text": "Số 11 là số bậc thầy mang năng lượng trực giác và truyền cảm hứng. Nó chứa đặc tính của số 2 nhưng ở cường độ cao hơn: nhạy cảm, lý tưởng và dễ bị giằng co bên trong.",
+   "source": "masters",
+   "status": "draft"
+  },
+  {
+   "id": "so-11-gift",
+   "tags": [
+    "n:11",
+    "aspect:gift"
+   ],
+   "label": "Số 11 · Thế mạnh",
+   "text": "Thế mạnh của số 11 là trực giác mạnh, khả năng khơi gợi niềm tin nơi người khác và nhìn thấy ý nghĩa sâu xa của sự việc.",
+   "source": "masters",
+   "status": "draft"
+  },
+  {
+   "id": "so-11-shadow",
+   "tags": [
+    "n:11",
+    "aspect:shadow"
+   ],
+   "label": "Số 11 · Điểm cần để ý",
+   "text": "Mặt cần để ý của số 11 là dễ căng thẳng thần kinh, tự đặt kỳ vọng quá cao và dao động giữa tự tin và nghi ngờ bản thân.",
+   "source": "masters",
+   "status": "draft"
+  },
+  {
+   "id": "so-11-relate",
+   "tags": [
+    "n:11",
+    "aspect:relate"
+   ],
+   "label": "Số 11 · Quan hệ",
+   "text": "Trong quan hệ, số 11 cần sự thấu hiểu tinh tế và kết nối về tinh thần. Họ cảm nhận rõ những điều không nói ra nên rất cần sự chân thành.",
+   "source": "masters",
+   "status": "draft"
+  },
+  {
+   "id": "so-11-work",
+   "tags": [
+    "n:11",
+    "aspect:work"
+   ],
+   "label": "Số 11 · Công việc",
+   "text": "Trong công việc, số 11 hợp vai trò truyền cảm hứng, tư vấn, giảng dạy, nghệ thuật hoặc nơi trực giác được coi trọng.",
+   "source": "masters",
+   "status": "draft"
+  },
+  {
+   "id": "so-11-inner",
+   "tags": [
+    "n:11",
+    "aspect:inner"
+   ],
+   "label": "Số 11 · Cảm xúc và nhịp sống",
+   "text": "Về cảm xúc, số 11 dễ quá tải khi tiếp nhận quá nhiều. Nghỉ ngơi đều đặn và thực hành giúp tĩnh tâm giúp họ vững hơn.",
+   "source": "masters",
+   "status": "draft"
+  },
+  {
+   "id": "so-11-growth",
+   "tags": [
+    "n:11",
+    "aspect:growth"
+   ],
+   "label": "Số 11 · Bài học",
+   "text": "Bài học của số 11 là đưa trực giác vào việc cụ thể, và khi áp lực lớn thì quay về những bài học thực tế của số 2.",
+   "source": "masters",
+   "status": "draft"
+  },
+  {
+   "id": "so-22-core",
+   "tags": [
+    "n:22",
+    "aspect:core"
+   ],
+   "label": "Số 22 · Bản chất",
+   "text": "Số 22 là số bậc thầy của người kiến tạo lớn. Nó chứa đặc tính của số 4 nhưng nâng lên tầm nhìn rộng: biến lý tưởng thành công trình thực tế.",
+   "source": "masters",
+   "status": "draft"
+  },
+  {
+   "id": "so-22-gift",
+   "tags": [
+    "n:22",
+    "aspect:gift"
+   ],
+   "label": "Số 22 · Thế mạnh",
+   "text": "Thế mạnh của số 22 là kết hợp tầm nhìn xa với khả năng tổ chức thực tế, xây dựng hệ thống có ích cho nhiều người.",
+   "source": "masters",
+   "status": "draft"
+  },
+  {
+   "id": "so-22-shadow",
+   "tags": [
+    "n:22",
+    "aspect:shadow"
+   ],
+   "label": "Số 22 · Điểm cần để ý",
+   "text": "Mặt cần để ý của số 22 là áp lực phải làm điều lớn, dễ tự ép mình và thất vọng khi tiến độ chậm.",
+   "source": "masters",
+   "status": "draft"
+  },
+  {
+   "id": "so-22-relate",
+   "tags": [
+    "n:22",
+    "aspect:relate"
+   ],
+   "label": "Số 22 · Quan hệ",
+   "text": "Trong quan hệ, số 22 trung thành và có trách nhiệm, nhưng dễ để công việc chiếm hết thời gian dành cho người thân.",
+   "source": "masters",
+   "status": "draft"
+  },
+  {
+   "id": "so-22-work",
+   "tags": [
+    "n:22",
+    "aspect:work"
+   ],
+   "label": "Số 22 · Công việc",
+   "text": "Trong công việc, số 22 hợp dự án quy mô lớn, quản lý, kiến trúc, kỹ thuật hoặc tổ chức xã hội.",
+   "source": "masters",
+   "status": "draft"
+  },
+  {
+   "id": "so-22-inner",
+   "tags": [
+    "n:22",
+    "aspect:inner"
+   ],
+   "label": "Số 22 · Cảm xúc và nhịp sống",
+   "text": "Về cảm xúc, số 22 mang nhiều trách nhiệm trong lòng. Chia nhỏ mục tiêu giúp họ bớt áp lực.",
+   "source": "masters",
+   "status": "draft"
+  },
+  {
+   "id": "so-22-growth",
+   "tags": [
+    "n:22",
+    "aspect:growth"
+   ],
+   "label": "Số 22 · Bài học",
+   "text": "Bài học của số 22 là kiên nhẫn xây từng viên gạch, và khi chưa sẵn sàng cho việc lớn thì sống tốt những bài học của số 4.",
+   "source": "masters",
+   "status": "draft"
+  },
+  {
+   "id": "so-33-core",
+   "tags": [
+    "n:33",
+    "aspect:core"
+   ],
+   "label": "Số 33 · Bản chất",
+   "text": "Số 33 là số bậc thầy của sự chữa lành và nâng đỡ. Nó chứa đặc tính của số 6 ở mức cao: tận tâm, giàu lòng trắc ẩn và hướng tới phục vụ.",
+   "source": "masters",
+   "status": "draft"
+  },
+  {
+   "id": "so-33-gift",
+   "tags": [
+    "n:33",
+    "aspect:gift"
+   ],
+   "label": "Số 33 · Thế mạnh",
+   "text": "Thế mạnh của số 33 là khả năng nâng đỡ, dạy dỗ, an ủi và tạo cảm giác được che chở cho người khác.",
+   "source": "masters",
+   "status": "draft"
+  },
+  {
+   "id": "so-33-shadow",
+   "tags": [
+    "n:33",
+    "aspect:shadow"
+   ],
+   "label": "Số 33 · Điểm cần để ý",
+   "text": "Mặt cần để ý của số 33 là dễ gánh nỗi đau của người khác, hy sinh quá mức và quên giới hạn của bản thân.",
+   "source": "masters",
+   "status": "draft"
+  },
+  {
+   "id": "so-33-relate",
+   "tags": [
+    "n:33",
+    "aspect:relate"
+   ],
+   "label": "Số 33 · Quan hệ",
+   "text": "Trong quan hệ, số 33 yêu thương vô điều kiện và cần học cách để người khác cũng chăm sóc mình.",
+   "source": "masters",
+   "status": "draft"
+  },
+  {
+   "id": "so-33-work",
+   "tags": [
+    "n:33",
+    "aspect:work"
+   ],
+   "label": "Số 33 · Công việc",
+   "text": "Trong công việc, số 33 hợp giáo dục, chăm sóc sức khỏe tinh thần, nghệ thuật chữa lành hoặc công việc cộng đồng.",
+   "source": "masters",
+   "status": "draft"
+  },
+  {
+   "id": "so-33-inner",
+   "tags": [
+    "n:33",
+    "aspect:inner"
+   ],
+   "label": "Số 33 · Cảm xúc và nhịp sống",
+   "text": "Về cảm xúc, số 33 rất nhạy cảm trước nỗi khổ của người khác. Ranh giới rõ ràng giúp họ không kiệt sức.",
+   "source": "masters",
+   "status": "draft"
+  },
+  {
+   "id": "so-33-growth",
+   "tags": [
+    "n:33",
+    "aspect:growth"
+   ],
+   "label": "Số 33 · Bài học",
+   "text": "Bài học của số 33 là phục vụ mà không đánh mất mình, và khi áp lực lớn thì quay về những bài học thực tế của số 6.",
+   "source": "masters",
+   "status": "draft"
+  },
+  {
+   "id": "thu-thach-0",
+   "tags": [
+    "challenge:0"
+   ],
+   "label": "Thử thách 0",
+   "text": "Thử thách 0 không chỉ ra một bài học cố định mà mở ra lựa chọn: người mang nó cần tự nhận ra mình đang yếu ở đâu trong cả chín bài học.",
+   "source": "calculation",
+   "status": "draft"
+  },
+  {
+   "id": "thu-thach-1",
+   "tags": [
+    "challenge:1"
+   ],
+   "label": "Thử thách 1",
+   "text": "Thử thách 1 là học cách tự đứng vững và khẳng định mình mà không phụ thuộc vào sự chấp thuận của người khác, cũng không trở nên cứng đầu.",
+   "source": "calculation",
+   "status": "draft"
+  },
+  {
+   "id": "thu-thach-2",
+   "tags": [
+    "challenge:2"
+   ],
+   "label": "Thử thách 2",
+   "text": "Thử thách 2 là quá nhạy cảm và dễ tổn thương; bài học là tin vào cảm nhận của mình mà không để lời người khác làm lung lay.",
+   "source": "calculation",
+   "status": "draft"
+  },
+  {
+   "id": "thu-thach-3",
+   "tags": [
+    "challenge:3"
+   ],
+   "label": "Thử thách 3",
+   "text": "Thử thách 3 là ngại thể hiện bản thân hoặc phân tán năng lượng; bài học là dám nói ra và theo đuổi đến cùng một hướng sáng tạo.",
+   "source": "calculation",
+   "status": "draft"
+  },
+  {
+   "id": "thu-thach-4",
+   "tags": [
+    "challenge:4"
+   ],
+   "label": "Thử thách 4",
+   "text": "Thử thách 4 là sự thiếu kiên nhẫn với nền tảng hoặc ngược lại quá cứng nhắc; bài học là làm việc có trật tự mà vẫn linh hoạt.",
+   "source": "calculation",
+   "status": "draft"
+  },
+  {
+   "id": "thu-thach-5",
+   "tags": [
+    "challenge:5"
+   ],
+   "label": "Thử thách 5",
+   "text": "Thử thách 5 là cân bằng giữa tự do và trách nhiệm; bài học là thay đổi có chủ đích thay vì chạy trốn khỏi cam kết.",
+   "source": "calculation",
+   "status": "draft"
+  },
+  {
+   "id": "thu-thach-6",
+   "tags": [
+    "challenge:6"
+   ],
+   "label": "Thử thách 6",
+   "text": "Thử thách 6 là kỳ vọng quá cao vào bản thân và người khác; bài học là chấp nhận sự không hoàn hảo và không áp đặt trách nhiệm.",
+   "source": "calculation",
+   "status": "draft"
+  },
+  {
+   "id": "thu-thach-7",
+   "tags": [
+    "challenge:7"
+   ],
+   "label": "Thử thách 7",
+   "text": "Thử thách 7 là xu hướng khép mình, hoài nghi; bài học là tin tưởng và mở lòng mà vẫn giữ chiều sâu suy nghĩ.",
+   "source": "calculation",
+   "status": "draft"
+  },
+  {
+   "id": "thu-thach-8",
+   "tags": [
+    "challenge:8"
+   ],
+   "label": "Thử thách 8",
+   "text": "Thử thách 8 nằm ở quan hệ với tiền bạc và quyền lực; bài học là dùng nguồn lực một cách cân bằng, không quá ham cũng không quá sợ.",
+   "source": "calculation",
+   "status": "draft"
+  },
+  {
+   "id": "vi-tri-lifePath",
+   "tags": [
+    "position:lifePath"
+   ],
+   "label": "Phương pháp · Số chủ đạo",
+   "text": "Số chủ đạo (Đường đời) tính từ ngày sinh đầy đủ và là chỉ số quan trọng nhất: nó mô tả con đường, bài học và kiểu trải nghiệm lặp lại suốt đời.",
+   "source": "calculation",
+   "status": "draft"
+  },
+  {
+   "id": "vi-tri-expression",
+   "tags": [
+    "position:expression"
+   ],
+   "label": "Phương pháp · Sứ mệnh",
+   "text": "Sứ mệnh tính từ toàn bộ họ tên khai sinh, mô tả tài năng tự nhiên và cách một người dùng khả năng của mình để đạt mục tiêu.",
+   "source": "expression",
+   "status": "draft"
+  },
+  {
+   "id": "vi-tri-soulUrge",
+   "tags": [
+    "position:soulUrge"
+   ],
+   "label": "Phương pháp · Linh hồn",
+   "text": "Linh hồn tính từ nguyên âm trong họ tên, mô tả mong muốn sâu bên trong, điều khiến người đó thật sự thấy thỏa mãn.",
+   "source": "soulUrge",
+   "status": "draft"
+  },
+  {
+   "id": "vi-tri-personality",
+   "tags": [
+    "position:personality"
+   ],
+   "label": "Phương pháp · Nhân cách",
+   "text": "Nhân cách tính từ phụ âm trong họ tên, mô tả ấn tượng bên ngoài và phần người khác thấy trước khi hiểu sâu.",
+   "source": "personality",
+   "status": "draft"
+  },
+  {
+   "id": "vi-tri-birthday",
+   "tags": [
+    "position:birthday"
+   ],
+   "label": "Phương pháp · Ngày sinh",
+   "text": "Số Ngày sinh là một năng khiếu cụ thể đi kèm Số chủ đạo, như một công cụ hỗ trợ trên con đường chính.",
+   "source": "birthday",
+   "status": "draft"
+  },
+  {
+   "id": "vi-tri-attitude",
+   "tags": [
+    "position:attitude"
+   ],
+   "label": "Phương pháp · Thái độ",
+   "text": "Số Thái độ tính từ ngày và tháng sinh, mô tả phản ứng đầu tiên và cách tiếp cận sự việc khi mới gặp.",
+   "source": "attitude",
+   "status": "draft"
+  },
+  {
+   "id": "vi-tri-maturity",
+   "tags": [
+    "position:maturity"
+   ],
+   "label": "Phương pháp · Trưởng thành",
+   "text": "Chỉ số Trưởng thành là tổng của Số chủ đạo và Sứ mệnh, mô tả mục tiêu ngày càng rõ dần từ tuổi trung niên.",
+   "source": "maturity",
+   "status": "draft"
+  },
+  {
+   "id": "vi-tri-balance",
+   "tags": [
+    "position:balance"
+   ],
+   "label": "Phương pháp · Cân bằng",
+   "text": "Số Cân bằng tính từ chữ cái đầu của các phần tên, gợi ý cách lấy lại thăng bằng khi gặp khó khăn hay xúc động mạnh.",
+   "source": "balance",
+   "status": "draft"
+  },
+  {
+   "id": "vi-tri-pinnacle",
+   "tags": [
+    "position:pinnacle"
+   ],
+   "label": "Phương pháp · Đỉnh cao",
+   "text": "Bốn Đỉnh cao chia cuộc đời thành bốn giai đoạn dài; mỗi Đỉnh cao mô tả bối cảnh và cơ hội nổi bật của giai đoạn đó.",
+   "source": "calculation",
+   "status": "draft"
+  },
+  {
+   "id": "vi-tri-challenge",
+   "tags": [
+    "position:challenge"
+   ],
+   "label": "Phương pháp · Thử thách",
+   "text": "Các Thử thách mô tả điểm yếu cần rèn luyện trong từng giai đoạn; chúng là bài tập để trưởng thành chứ không phải điều xấu cố định.",
+   "source": "calculation",
+   "status": "draft"
+  },
+  {
+   "id": "vi-tri-lessons",
+   "tags": [
+    "position:lessons"
+   ],
+   "label": "Phương pháp · Bài học từ họ tên",
+   "text": "Bài học từ họ tên là những con số không xuất hiện trong họ tên khai sinh; chúng gợi ý kỹ năng cần chủ động bồi đắp.",
+   "source": "calculation",
+   "status": "draft"
+  },
+  {
+   "id": "vi-tri-year",
+   "tags": [
+    "position:year"
+   ],
+   "label": "Phương pháp · Năm cá nhân",
+   "text": "Năm cá nhân mô tả chủ đề chung của cả năm trong chu kỳ chín năm; năm chuyển vào ngày 1/1 theo cách đọc này.",
+   "source": "year",
+   "status": "draft"
+  },
+  {
+   "id": "vi-tri-month",
+   "tags": [
+    "position:month"
+   ],
+   "label": "Phương pháp · Tháng cá nhân",
+   "text": "Tháng cá nhân là chủ đề nhỏ hơn nằm trong Năm cá nhân, cho biết tháng này nên dồn sức vào khía cạnh nào của chủ đề năm.",
+   "source": "month",
+   "status": "draft"
+  },
+  {
+   "id": "vi-tri-day",
+   "tags": [
+    "position:day"
+   ],
+   "label": "Phương pháp · Ngày cá nhân",
+   "text": "Ngày cá nhân là lớp chi tiết nhất, nằm trong Tháng và Năm cá nhân; nó gợi ý nhịp hành động phù hợp cho một ngày cụ thể.",
+   "source": "day",
+   "status": "draft"
+  },
+  {
+   "id": "quy-tac-layering",
+   "tags": [
+    "rule:layering"
+   ],
+   "label": "Quy tắc đọc kết hợp",
+   "text": "Khi đọc một ngày, website đặt Ngày cá nhân bên trong Tháng và Năm cá nhân: năm cho biết bối cảnh lớn, tháng cho biết trọng tâm hiện tại, ngày cho biết cách hành động hôm đó. Cùng một Ngày cá nhân có thể mang sắc thái rất khác khi nằm trong tháng và năm khác nhau.",
+   "source": "site",
+   "status": "draft"
+  },
+  {
+   "id": "quy-tac-repeat-day",
+   "tags": [
+    "rule:repeat-day"
+   ],
+   "label": "Quy tắc đọc kết hợp",
+   "text": "Ngày cá nhân lặp lại mỗi chín ngày, nên số của ngày không đủ để phân biệt các ngày. Website dùng thêm vị trí trong tháng, thứ trong tuần, chu kỳ chín ngày và quan hệ với các chỉ số gốc để đọc riêng từng ngày.",
+   "source": "site",
+   "status": "draft"
+  },
+  {
+   "id": "quy-tac-resonance",
+   "tags": [
+    "rule:resonance"
+   ],
+   "label": "Quy tắc đọc kết hợp",
+   "text": "Khi số của một kỳ trùng với một chỉ số gốc, website đọc đó là kỳ cộng hưởng: đặc tính của chỉ số gốc được khuếch đại, cả thế mạnh lẫn điểm cần để ý.",
+   "source": "site",
+   "status": "draft"
+  },
+  {
+   "id": "quy-tac-repeat-core",
+   "tags": [
+    "rule:repeat-core"
+   ],
+   "label": "Quy tắc đọc kết hợp",
+   "text": "Khi một con số xuất hiện ở nhiều vị trí trong bản đồ, đặc tính của nó trở thành nét nổi bật; website đọc đó là chủ đề trung tâm cần được chú ý nhiều nhất.",
+   "source": "site",
+   "status": "draft"
+  },
+  {
+   "id": "quy-tac-inner-outer",
+   "tags": [
+    "rule:inner-outer"
+   ],
+   "label": "Quy tắc đọc kết hợp",
+   "text": "Khi Linh hồn và Nhân cách khác nhau rõ, bên trong và bên ngoài có thể không khớp: người khác thấy một kiểu, còn bản thân mong muốn một kiểu khác. Hiểu khoảng cách này giúp giảm hiểu lầm.",
+   "source": "site",
+   "status": "draft"
+  },
+  {
+   "id": "quy-tac-path-talent",
+   "tags": [
+    "rule:path-talent"
+   ],
+   "label": "Quy tắc đọc kết hợp",
+   "text": "So Số chủ đạo với Sứ mệnh cho thấy con đường và công cụ có cùng hướng hay không: cùng nhóm thì công cụ hỗ trợ con đường, khác nhóm thì cần học cách phối hợp.",
+   "source": "site",
+   "status": "draft"
+  },
+  {
+   "id": "quy-tac-families",
+   "tags": [
+    "rule:families"
+   ],
+   "label": "Quy tắc đọc kết hợp",
+   "text": "Website dùng quy ước ba nhóm năng lượng để so sánh các con số: nhóm tư duy và độc lập (1, 5, 7), nhóm thực tế và xây dựng (2, 4, 8), nhóm cảm xúc và sáng tạo (3, 6, 9). Số bậc thầy được xếp theo số rút gọn của nó.",
+   "source": "site",
+   "status": "draft"
+  },
+  {
+   "id": "quy-tac-master",
+   "tags": [
+    "rule:master"
+   ],
+   "label": "Quy tắc đọc kết hợp",
+   "text": "Số bậc thầy 11, 22 và 33 mang tiềm năng lớn đi kèm áp lực lớn; khi chưa sẵn sàng, người mang nó thường sống theo số rút gọn (2, 4, 6).",
+   "source": "masters",
+   "status": "draft"
+  },
+  {
+   "id": "quy-tac-next-cycle",
+   "tags": [
+    "rule:next-cycle"
+   ],
+   "label": "Quy tắc đọc kết hợp",
+   "text": "Những ngày cuối của một tháng hoặc năm cá nhân thường hợp để hoàn tất và chuẩn bị cho chủ đề kế tiếp, vì website đọc chuyển giao giữa hai kỳ như một đoạn nối.",
+   "source": "site",
+   "status": "draft"
+  },
+  {
+   "id": "lich-early-month",
+   "tags": [
+    "calendar:early-month"
+   ],
+   "label": "Bối cảnh lịch",
+   "text": "Đầu tháng là lúc hợp để đặt ý định và lên kế hoạch cho chủ đề của tháng.",
+   "source": "site",
+   "status": "draft"
+  },
+  {
+   "id": "lich-mid-month",
+   "tags": [
+    "calendar:mid-month"
+   ],
+   "label": "Bối cảnh lịch",
+   "text": "Giữa tháng là lúc hợp để duy trì nhịp và điều chỉnh những gì đã bắt đầu.",
+   "source": "site",
+   "status": "draft"
+  },
+  {
+   "id": "lich-late-month",
+   "tags": [
+    "calendar:late-month"
+   ],
+   "label": "Bối cảnh lịch",
+   "text": "Cuối tháng là lúc hợp để tổng kết, khép việc dở và chuẩn bị cho tháng sau.",
+   "source": "site",
+   "status": "draft"
+  },
+  {
+   "id": "lich-weekday-start",
+   "tags": [
+    "calendar:weekday-start"
+   ],
+   "label": "Bối cảnh lịch",
+   "text": "Đầu tuần thường bận và nhiều việc mới; năng lượng của ngày nên dùng vào việc ưu tiên nhất.",
+   "source": "site",
+   "status": "draft"
+  },
+  {
+   "id": "lich-weekday-mid",
+   "tags": [
+    "calendar:weekday-mid"
+   ],
+   "label": "Bối cảnh lịch",
+   "text": "Giữa tuần là lúc công việc đã vào nhịp, hợp để làm sâu một việc.",
+   "source": "site",
+   "status": "draft"
+  },
+  {
+   "id": "lich-weekday-end",
+   "tags": [
+    "calendar:weekday-end"
+   ],
+   "label": "Bối cảnh lịch",
+   "text": "Cuối tuần là lúc có nhiều thời gian cho bản thân, gia đình và nghỉ ngơi.",
+   "source": "site",
+   "status": "draft"
+  },
+  {
+   "id": "lich-mini-start",
+   "tags": [
+    "calendar:mini-start"
+   ],
+   "label": "Bối cảnh lịch",
+   "text": "Ngày cá nhân 1 mở đầu một chu kỳ chín ngày nhỏ; điều bắt đầu hôm nay sẽ đi qua đủ chín nhịp trước khi chu kỳ mới tới.",
+   "source": "site",
+   "status": "draft"
+  },
+  {
+   "id": "lich-mini-end",
+   "tags": [
+    "calendar:mini-end"
+   ],
+   "label": "Bối cảnh lịch",
+   "text": "Ngày cá nhân 9 khép lại chu kỳ chín ngày nhỏ; đây là lúc dọn dẹp để ngày mai bắt đầu nhẹ nhàng.",
+   "source": "site",
+   "status": "draft"
+  }
+ ]
+}
