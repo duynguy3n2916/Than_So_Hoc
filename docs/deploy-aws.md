@@ -59,7 +59,7 @@ Làm trong AWS Console, mục Lambda, region Singapore.
        "Condition": {
          "StringEquals": {
            "token.actions.githubusercontent.com:aud": "sts.amazonaws.com",
-           "token.actions.githubusercontent.com:sub": "repo:duynguy3n2916/than_so_hoc:ref:refs/heads/main"
+           "token.actions.githubusercontent.com:sub": "repo:duynguy3n2916/Than_So_Hoc:ref:refs/heads/main"
          }
        }
      }]
