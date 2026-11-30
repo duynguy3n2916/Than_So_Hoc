@@ -16,7 +16,7 @@ $backendUrl = "http://127.0.0.1:$BackendPort"
 $services = @(
     @{
         Name = 'Backend'; Directory = 'backend'; Port = $BackendPort; Package = 'tsx'
-        Probe = "$backendUrl/api/readings/family?period=month&value=6"
+        Probe = "$backendUrl/api/health"
         Command = 'npm.cmd run dev'
         Environment = @{ PORT = "$BackendPort"; FRONTEND_ORIGIN = "$frontendUrl,http://localhost:$FrontendPort" }
     }
@@ -58,8 +58,8 @@ function Test-ServiceReady($Service) {
                 return $body.Contains('id="birth-name"') -and $body.Contains('id="landing-title"')
             }
 
-            $reading = ConvertFrom-Json -InputObject $body
-            return $reading.topic.id -eq 'family' -and $reading.cycle.period -eq 'month' -and $reading.cycle.value -eq 6
+            $health = ConvertFrom-Json -InputObject $body
+            return $health.status -eq 'ok'
         } finally {
             $response.Dispose()
         }
